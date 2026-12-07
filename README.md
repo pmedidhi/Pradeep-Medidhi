@@ -42,7 +42,7 @@ Coming soon! I'm working on practical projects covering:
 ### 🤝 Connect With Me
 
 - LinkedIn: [Pradeep Medidhi](https://www.linkedin.com/in/pradeep-medidhi-bb927213a)
-- GitHub: [My GitHub Profile](https://github.com/)
+- GitHub: [Pradeep Medidhi](https://github.com/pmedidhi)
 
 ---
 
